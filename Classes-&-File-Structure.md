@@ -1,7 +1,7 @@
 # Classes
 Classes are where you put your code in Java.
 
-## 🟩Creating a Class
+## Creating a Class
 To create a class, simply right click on the folder you want to put your class in, then select "New" > "Java Class." Then type a name that describes what you will put in the class.
 
 Lets start by creating a class that spins a motor. Create a new class in your "TeleOp" folder and call it "NewOpMode". It should look like this.
