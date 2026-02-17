@@ -1,4 +1,4 @@
-# 🟩Configuring the Robot
+# Configuring the Robot
 Your config is how your robot knows where each element of the robot is plugged into the control, expansion, or servo hubs. 
 
 ## Connecting to the robot. 
