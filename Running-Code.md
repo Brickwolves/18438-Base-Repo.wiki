@@ -1,0 +1,2 @@
+# Running Your Code
+Now, the fun part. To run your code, get your driver station out and connect it to the robot wifi (like we did when we configured the robot). Wait a few seconds for the robot to connect, then select the opmode that you coded
