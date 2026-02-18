@@ -20,7 +20,6 @@ Now, you'll notice that your line of code is going to throw an error. To deal wi
 
 <img width="530" height="291" alt="image" src="https://github.com/user-attachments/assets/3fcb1789-a61d-4178-b423-adfe5d5947a3" />
 
-
 Usually, methods are blocks of code that will only run when you "call" them. However, these two methods are special. The init method runs once when you initialize the opmode, and the second one LOOPS when your robot is running. These are the ONLY methods that operate like this in your codebase.
 ### Making the Motor
 
@@ -36,5 +35,12 @@ Finally, in the loop, set the power of the motor, like this:
 
 <img width="291" height="106" alt="image" src="https://github.com/user-attachments/assets/e0089a11-791d-4e17-9d7a-c8b57a53caba" />
 
+### File Structure
+
+When Making a large code base, we use a clear class hierarchy, like this:
+
+<img width="511" height="261" alt="FileStructure drawio" src="https://github.com/user-attachments/assets/aaf36028-f8bc-4069-bd30-70ab90175208" />
+
+So every part of your code gets accessed from your "subsystems." These are your intakes, depositors, drivetrains, etc. These can be defined pretty arbitrarily, but each subsystem 
 
 
